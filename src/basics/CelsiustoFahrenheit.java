@@ -6,9 +6,9 @@ public class CelsiustoFahrenheit {
     public static void main (String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the temperature in Celsius :");
-        int c = sc.nextInt();
+        float tempC = sc.nextFloat();
 
-        float f = (c*9/5) +32;
-        System.out.print("The temperature in Fahrenheit is:"+f+"F");
+        float tempF = (tempC*9/5) +32;
+        System.out.print("The temperature in Fahrenheit is:"+tempF+"F");
     }
 }
